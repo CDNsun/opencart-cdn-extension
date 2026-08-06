@@ -7,6 +7,10 @@ JavaScript files, fonts, and other theme assets load through a configured CDN
 Service Domain. It does not change OpenCart core files and does not require an
 OCMOD XML modification or VQmod.
 
+The installation ZIP includes a metadata-only `install.xml` descriptor for
+OpenCart Marketplace package compatibility. It contains no file modification
+operations.
+
 ## Compatibility
 
 - OpenCart 3.x
